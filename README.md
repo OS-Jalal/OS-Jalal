@@ -2,6 +2,7 @@
 <p align="center"><b>Full-Stack Developer · Freelance Web Designer · Robotics Coach · Network Specialist</b><br>Tehran, Iran</p>
 
 <p align="center">
+  <a href="https://aliasgharjalalieh.ir"><img src="https://img.shields.io/badge/Website-aliasgharjalalieh.ir-17492F?logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/aliasgharjalalieh/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Asghar%20Jalalieh-0A66C2?logo=linkedin&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Iran%20Open%20RoboCup%202026-1st%20%26%203rd%20Place%20(Coach)-gold">
   <img src="https://img.shields.io/github/followers/OS-Jalal?style=social">
@@ -68,4 +69,5 @@
 </details>
 
 ## 📫 Reach me
-LinkedIn: [aliasgharjalalieh](https://www.linkedin.com/in/aliasgharjalalieh/)
+LinkedIn: [aliasgharjalalieh](https://www.linkedin.com/in/aliasgharjalalieh/)  
+Website: [aliasgharjalalieh.ir](https://aliasgharjalalieh.ir) · Resume (EN/FA) and certificates online
