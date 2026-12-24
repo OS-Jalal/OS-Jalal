@@ -39,9 +39,23 @@
 
 **Robotics & Design** &nbsp; ![Webots](https://img.shields.io/badge/-Webots-orange) ![Adobe](https://img.shields.io/badge/-Adobe%20CC-FF0000?logo=adobecreativecloud&logoColor=white)
 
-## 📌 Featured project
-**[Data Force — Iran Open 2026 Soccer Simulation](https://github.com/OS-Jalal/Data-Force-helli-7---Iranopen-2026-soccer-simulation)**
-1st-place team, Junior Soccer Simulation Secondary at RoboCup Iran Open 2026. Python/Webots controllers with English and Persian documentation.
+## 📂 Projects
+
+### 🤖 Robotics
+| Project | What it is | Stack |
+|---|---|---|
+| **[Data Force — Iran Open 2026](https://github.com/OS-Jalal/Data-Force-helli-7---Iranopen-2026-soccer-simulation)** | Code of the 1st-place team in Junior Soccer Simulation Secondary, with English and Persian docs | Python · Webots |
+
+### 🌐 Web
+| Project | What it is | Stack |
+|---|---|---|
+| **[HellLib](https://github.com/Wolbyte/HellLib)** | Library management system built by students of Allameh Helli 7; I contributed to the frontend | Next.js · Django · Docker |
+
+### 🔧 Open-source contributions
+| Repository | Contribution | Status |
+|---|---|---|
+| **[robocup-junior/rcj-soccersim](https://github.com/robocup-junior/rcj-soccersim)** | [Align the blue team's score with its name (#149)](https://github.com/robocup-junior/rcj-soccersim/pull/149) | In review |
+| **[Wolbyte/HellLib](https://github.com/Wolbyte/HellLib)** | [Sidebar (#7)](https://github.com/Wolbyte/HellLib/pull/7) · [Student registration (#21)](https://github.com/Wolbyte/HellLib/pull/21) | Merged |
 
 ## 📊 GitHub stats
 <p>
@@ -63,7 +77,10 @@
 
 **دستاوردها (RoboCup Iran Open):** ۱۴۰۵ مربی دو تیم، مقام اول و سوم · ۱۴۰۴ مقام اول · ۱۴۰۳ مقام اول · ۱۴۰۲ مقام سوم.
 
-**پروژه‌ی شاخص:** [Data Force — شبیه‌ساز فوتبال RoboCup](https://github.com/OS-Jalal/Data-Force-helli-7---Iranopen-2026-soccer-simulation) با مستندات فارسی و انگلیسی.
+**پروژه‌ها:**
+- 🤖 رباتیک: [Data Force، شبیه‌ساز فوتبال RoboCup](https://github.com/OS-Jalal/Data-Force-helli-7---Iranopen-2026-soccer-simulation) با مستندات فارسی و انگلیسی
+- 🌐 وب: [HellLib](https://github.com/Wolbyte/HellLib)، سامانه‌ی مدیریت کتابخانه‌ی دبیرستان علامه حلی ۷ (همکاری در فرانت‌اند)
+- 🔧 متن‌باز: [PR در شبیه‌ساز رسمی RoboCupJunior](https://github.com/robocup-junior/rcj-soccersim/pull/149) (در انتظار بررسی)
 
 </div>
 </details>
