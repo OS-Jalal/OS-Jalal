@@ -49,6 +49,7 @@
 ### 📡 IoT
 | Project | What it is | Stack |
 |---|---|---|
+| **[Frost IoT](https://github.com/OS-Jalal/frost-iot)** | Digital twin of a refrigerator: 3D model, live charts, energy estimate and chat-bot alerts | React · TypeScript · three.js · PHP |
 | **[FridgeGuard](https://github.com/OS-Jalal/fridgeguard)** | Fridge temperature monitor with chat-bot alerts and live dashboards; the demo runs without hardware | PHP · MySQL · JavaScript |
 
 ### 🌐 Web
@@ -84,6 +85,7 @@
 
 **پروژه‌ها:**
 - 🤖 رباتیک: [Data Force، شبیه‌ساز فوتبال RoboCup](https://github.com/OS-Jalal/Data-Force-helli-7---Iranopen-2026-soccer-simulation) با مستندات فارسی و انگلیسی
+- 🧊 دوقلوی دیجیتال: [فراست](https://github.com/OS-Jalal/frost-iot)، مدل سه‌بعدی یخچال با نمودار زنده، تخمین مصرف برق و هشدار در «بله»
 - 📡 اینترنت اشیا: [FridgeGuard](https://github.com/OS-Jalal/fridgeguard)، پایش دمای یخچال با هشدار در «بله» و داشبورد زنده (دمو بدون سخت‌افزار اجرا می‌شه)
 - 🌐 وب: [HellLib](https://github.com/Wolbyte/HellLib)، سامانه‌ی مدیریت کتابخانه‌ی دبیرستان علامه حلی ۷ (همکاری در فرانت‌اند)
 - 🔧 متن‌باز: [PR در شبیه‌ساز رسمی RoboCupJunior](https://github.com/robocup-junior/rcj-soccersim/pull/149) (در انتظار بررسی)
