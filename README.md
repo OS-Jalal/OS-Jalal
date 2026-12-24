@@ -11,12 +11,21 @@ Every demo runs in the browser, with no account needed.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://os-jalal.github.io/el-shop-demo/"><img src="https://raw.githubusercontent.com/OS-Jalal/el-shop-demo/HEAD/docs/apart.png" alt="El Shop" width="100%"></a>
+<h3>El Shop</h3>
+<p>A shop for robot parts: scroll and the robot comes apart into the parts you can buy, all at real size.</p>
+<p><sub>Next.js, NestJS, PostgreSQL, three.js</sub></p>
+<p><a href="https://os-jalal.github.io/el-shop-demo/">Live demo</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://os-jalal.github.io/Captain/"><img src="https://raw.githubusercontent.com/OS-Jalal/Captain/HEAD/docs/media/week.png" alt="Captain" width="100%"></a>
 <h3>Captain</h3>
 <p>Study planning for students and their advisors: weekly plans, tests, progress and live chat.</p>
 <p><sub>React, TypeScript, Express, MongoDB</sub></p>
 <p><a href="https://os-jalal.github.io/Captain/">Live demo</a> | <a href="https://github.com/OS-Jalal/Captain">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://os-jalal.github.io/Sanad/"><img src="https://raw.githubusercontent.com/OS-Jalal/Sanad/HEAD/docs/ask.png" alt="Sanad" width="100%"></a>
 <h3>Sanad</h3>
@@ -24,8 +33,6 @@ Every demo runs in the browser, with no account needed.
 <p><sub>React, TypeScript, Hono, SQLite</sub></p>
 <p><a href="https://os-jalal.github.io/Sanad/">Live demo</a> | <a href="https://github.com/OS-Jalal/Sanad">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://os-jalal.github.io/frost-iot/en.html"><img src="https://raw.githubusercontent.com/OS-Jalal/frost-iot/HEAD/docs/dashboard.jpg" alt="Frost IoT" width="100%"></a>
 <h3>Frost IoT</h3>
@@ -33,6 +40,8 @@ Every demo runs in the browser, with no account needed.
 <p><sub>React, TypeScript, three.js, PHP</sub></p>
 <p><a href="https://os-jalal.github.io/frost-iot/en.html">Live demo</a> | <a href="https://github.com/OS-Jalal/frost-iot">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://os-jalal.github.io/snow-castle/"><img src="https://raw.githubusercontent.com/OS-Jalal/snow-castle/HEAD/docs/media/castle.jpg" alt="Snow Castle" width="100%"></a>
 <h3>Snow Castle</h3>
@@ -40,8 +49,6 @@ Every demo runs in the browser, with no account needed.
 <p><sub>TypeScript, three.js, Vite</sub></p>
 <p><a href="https://os-jalal.github.io/snow-castle/">Live demo</a> | <a href="https://github.com/OS-Jalal/snow-castle">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://os-jalal.github.io/Sohrab/"><img src="https://raw.githubusercontent.com/OS-Jalal/Sohrab/HEAD/docs/panel.png" alt="Sohrab" width="100%"></a>
 <h3>Sohrab</h3>
@@ -49,15 +56,10 @@ Every demo runs in the browser, with no account needed.
 <p><sub>Python, Telethon, SQLite</sub></p>
 <p><a href="https://os-jalal.github.io/Sohrab/">Live demo</a> | <a href="https://github.com/OS-Jalal/Sohrab">Code</a></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://os-jalal.github.io/tel_extraction/"><img src="https://raw.githubusercontent.com/OS-Jalal/tel_extraction/HEAD/docs/page.png" alt="tel_extraction" width="100%"></a>
-<h3>tel_extraction</h3>
-<p>Archives the Telegram channels you follow into a searchable offline page.</p>
-<p><sub>Python, Telethon, SQLite</sub></p>
-<p><a href="https://os-jalal.github.io/tel_extraction/">Live demo</a> | <a href="https://github.com/OS-Jalal/tel_extraction">Code</a></p>
-</td>
 </tr>
 </table>
+
+**[tel_extraction](https://github.com/OS-Jalal/tel_extraction)**: archives the Telegram channels you follow into a searchable offline page. [Live demo](https://os-jalal.github.io/tel_extraction/)
 
 **[FridgeGuard](https://github.com/OS-Jalal/fridgeguard)**: fridge temperature monitor in plain PHP and MySQL, with chat-bot alerts and live dashboards. The demo runs without hardware.
 
@@ -86,9 +88,9 @@ Every demo runs in the browser, with no account needed.
 
 | | |
 |---|---|
-| **Web** | TypeScript, JavaScript, React, three.js, Node.js, Express, PHP |
+| **Web** | TypeScript, JavaScript, React, Next.js, three.js, Node.js, NestJS, Express, PHP |
 | **Python and robotics** | Python, Telethon, Webots, C++ |
-| **Data** | MongoDB, MySQL, SQLite |
+| **Data** | PostgreSQL, MongoDB, MySQL, SQLite |
 | **Systems** | Linux, Windows Server, TCP/IP, Docker, GitHub Actions |
 | **Design** | Adobe Creative Suite, right-to-left interfaces |
 

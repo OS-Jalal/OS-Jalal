@@ -13,12 +13,21 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://os-jalal.github.io/el-shop-demo/"><img src="https://raw.githubusercontent.com/OS-Jalal/el-shop-demo/HEAD/docs/apart.png" alt="ال‌شاپ" width="100%"></a>
+<h3>ال‌شاپ</h3>
+<p>فروشگاه قطعات رباتیک: با اسکرول، ربات به قطعه‌هایی که می‌فروشد باز می‌شود، همه با اندازه‌ی واقعی.</p>
+<p><sub>Next.js, NestJS, PostgreSQL, three.js</sub></p>
+<p><a href="https://os-jalal.github.io/el-shop-demo/">دموی آنلاین</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://os-jalal.github.io/Captain/"><img src="https://raw.githubusercontent.com/OS-Jalal/Captain/HEAD/docs/media/week.png" alt="کاپیتان" width="100%"></a>
 <h3>کاپیتان</h3>
 <p>برنامه‌ریزی درسی مشترک دانش‌آموز و مشاور، با آزمون، گزارش پیشرفت و گفتگوی زنده.</p>
 <p><sub>React, TypeScript, Express, MongoDB</sub></p>
 <p><a href="https://os-jalal.github.io/Captain/">دموی آنلاین</a> | <a href="https://github.com/OS-Jalal/Captain">کد</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://os-jalal.github.io/Sanad/"><img src="https://raw.githubusercontent.com/OS-Jalal/Sanad/HEAD/docs/ask.png" alt="سند" width="100%"></a>
 <h3>سند</h3>
@@ -26,8 +35,6 @@
 <p><sub>React, TypeScript, Hono, SQLite</sub></p>
 <p><a href="https://os-jalal.github.io/Sanad/">دموی آنلاین</a> | <a href="https://github.com/OS-Jalal/Sanad">کد</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://os-jalal.github.io/frost-iot/"><img src="https://raw.githubusercontent.com/OS-Jalal/frost-iot/HEAD/docs/dashboard.jpg" alt="فراست" width="100%"></a>
 <h3>فراست</h3>
@@ -35,6 +42,8 @@
 <p><sub>React, TypeScript, three.js, PHP</sub></p>
 <p><a href="https://os-jalal.github.io/frost-iot/">دموی آنلاین</a> | <a href="https://github.com/OS-Jalal/frost-iot">کد</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://os-jalal.github.io/snow-castle/"><img src="https://raw.githubusercontent.com/OS-Jalal/snow-castle/HEAD/docs/media/castle.jpg" alt="قصر برفی" width="100%"></a>
 <h3>قصر برفی</h3>
@@ -42,8 +51,6 @@
 <p><sub>TypeScript, three.js, Vite</sub></p>
 <p><a href="https://os-jalal.github.io/snow-castle/">دموی آنلاین</a> | <a href="https://github.com/OS-Jalal/snow-castle">کد</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://os-jalal.github.io/Sohrab/"><img src="https://raw.githubusercontent.com/OS-Jalal/Sohrab/HEAD/docs/panel.png" alt="سهراب" width="100%"></a>
 <h3>سهراب</h3>
@@ -51,15 +58,10 @@
 <p><sub>Python, Telethon, SQLite</sub></p>
 <p><a href="https://os-jalal.github.io/Sohrab/">دموی آنلاین</a> | <a href="https://github.com/OS-Jalal/Sohrab">کد</a></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://os-jalal.github.io/tel_extraction/"><img src="https://raw.githubusercontent.com/OS-Jalal/tel_extraction/HEAD/docs/page.png" alt="آرشیو کانال تلگرام" width="100%"></a>
-<h3>آرشیو کانال تلگرام</h3>
-<p>پیام‌ها و فایل‌های کانال‌ها را در یک صفحه‌ی آفلاین با جستجو ذخیره می‌کند.</p>
-<p><sub>Python, Telethon, SQLite</sub></p>
-<p><a href="https://os-jalal.github.io/tel_extraction/">دموی آنلاین</a> | <a href="https://github.com/OS-Jalal/tel_extraction">کد</a></p>
-</td>
 </tr>
 </table>
+
+**[آرشیو کانال تلگرام](https://github.com/OS-Jalal/tel_extraction)**: پیام‌ها و فایل‌های کانال‌ها را در یک صفحه‌ی آفلاین با جستجو ذخیره می‌کند. [دموی آنلاین](https://os-jalal.github.io/tel_extraction/)
 
 **[FridgeGuard](https://github.com/OS-Jalal/fridgeguard)**: پایش دمای یخچال با PHP و MySQL، هشدار در «بله» و داشبورد زنده. دمو بدون سخت‌افزار اجرا می‌شود.
 
