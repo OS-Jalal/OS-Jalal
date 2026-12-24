@@ -46,6 +46,11 @@
 |---|---|---|
 | **[Data Force — Iran Open 2026](https://github.com/OS-Jalal/Data-Force-helli-7---Iranopen-2026-soccer-simulation)** | Code of the 1st-place team in Junior Soccer Simulation Secondary, with English and Persian docs | Python · Webots |
 
+### 📡 IoT
+| Project | What it is | Stack |
+|---|---|---|
+| **[FridgeGuard](https://github.com/OS-Jalal/fridgeguard)** | Fridge temperature monitor with chat-bot alerts and live dashboards; the demo runs without hardware | PHP · MySQL · JavaScript |
+
 ### 🌐 Web
 | Project | What it is | Stack |
 |---|---|---|
@@ -79,6 +84,7 @@
 
 **پروژه‌ها:**
 - 🤖 رباتیک: [Data Force، شبیه‌ساز فوتبال RoboCup](https://github.com/OS-Jalal/Data-Force-helli-7---Iranopen-2026-soccer-simulation) با مستندات فارسی و انگلیسی
+- 📡 اینترنت اشیا: [FridgeGuard](https://github.com/OS-Jalal/fridgeguard)، پایش دمای یخچال با هشدار در «بله» و داشبورد زنده (دمو بدون سخت‌افزار اجرا می‌شه)
 - 🌐 وب: [HellLib](https://github.com/Wolbyte/HellLib)، سامانه‌ی مدیریت کتابخانه‌ی دبیرستان علامه حلی ۷ (همکاری در فرانت‌اند)
 - 🔧 متن‌باز: [PR در شبیه‌ساز رسمی RoboCupJunior](https://github.com/robocup-junior/rcj-soccersim/pull/149) (در انتظار بررسی)
 
