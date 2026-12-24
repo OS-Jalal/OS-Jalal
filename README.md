@@ -56,6 +56,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | **[Captain](https://github.com/OS-Jalal/Captain)** | Study planning for students and their advisors: weekly plans, tests, progress and live chat, in Persian · [live demo](https://os-jalal.github.io/Captain/) | React · TypeScript · Express · MongoDB |
+| **[Sanad](https://github.com/OS-Jalal/Sanad)** | Ask Persian contracts and regulations, and see the exact clause and page behind every answer · [live demo](https://os-jalal.github.io/Sanad/) | React · TypeScript · Hono · SQLite |
 | **[Snow Castle](https://github.com/OS-Jalal/snow-castle)** | Scroll-driven 3D winter story in Persian: a castle, a book you can turn and a real star map · [live demo](https://os-jalal.github.io/snow-castle/) | TypeScript · three.js · Vite |
 | **[HellLib](https://github.com/Wolbyte/HellLib)** | Library management system built by students of Allameh Helli 7; I contributed to the frontend | Next.js · Django · Docker |
 
@@ -63,11 +64,13 @@
 | Project | What it is | Stack |
 |---|---|---|
 | **[tel_extraction](https://github.com/OS-Jalal/tel_extraction)** | Archives the Telegram channels you follow into a searchable offline page · [live demo](https://os-jalal.github.io/tel_extraction/) | Python · Telethon · SQLite |
+| **[Sohrab](https://github.com/OS-Jalal/Sohrab)** | Watches busy Telegram groups and alerts you only about messages that match your rules · [live demo](https://os-jalal.github.io/Sohrab/) | Python · Telethon · SQLite |
 
 ### 🔧 Open-source contributions
 | Repository | Contribution | Status |
 |---|---|---|
 | **[robocup-junior/rcj-soccersim](https://github.com/robocup-junior/rcj-soccersim)** | [Align the blue team's score with its name (#149)](https://github.com/robocup-junior/rcj-soccersim/pull/149) | In review |
+| **[cyberbotics/webots](https://github.com/cyberbotics/webots)** | Two pull requests ([#7244](https://github.com/cyberbotics/webots/pull/7244), [#7245](https://github.com/cyberbotics/webots/pull/7245)) | In review |
 | **[Wolbyte/HellLib](https://github.com/Wolbyte/HellLib)** | [Sidebar (#7)](https://github.com/Wolbyte/HellLib/pull/7) · [Student registration (#21)](https://github.com/Wolbyte/HellLib/pull/21) | Merged |
 
 ## 📊 GitHub stats
@@ -95,9 +98,11 @@
 - 🧊 دوقلوی دیجیتال: [فراست](https://github.com/OS-Jalal/frost-iot)، مدل سه‌بعدی یخچال با نمودار زنده، تخمین مصرف برق و هشدار در «بله» ([دموی آنلاین](https://os-jalal.github.io/frost-iot/))
 - 📡 اینترنت اشیا: [FridgeGuard](https://github.com/OS-Jalal/fridgeguard)، پایش دمای یخچال با هشدار در «بله» و داشبورد زنده (دمو بدون سخت‌افزار اجرا می‌شه)
 - 📝 آموزش: [کاپیتان](https://github.com/OS-Jalal/Captain)، برنامه‌ریزی درسی مشترک دانش‌آموز و مشاور با آزمون، گزارش پیشرفت و گفتگو ([دموی آنلاین](https://os-jalal.github.io/Captain/))
+- 📄 سندها: [سند](https://github.com/OS-Jalal/Sanad)، پرسش از قرارداد و آیین‌نامه با بند و صفحه‌ی دقیق جواب ([دموی آنلاین](https://os-jalal.github.io/Sanad/))
 - 🏰 وب سه‌بعدی: [قصر برفی](https://github.com/OS-Jalal/snow-castle)، یک قصه‌ی زمستانی که با اسکرول جلو می‌ره، با کتاب ورق‌خور و آسمان واقعی ([دموی آنلاین](https://os-jalal.github.io/snow-castle/))
 - 🌐 وب: [HellLib](https://github.com/Wolbyte/HellLib)، سامانه‌ی مدیریت کتابخانه‌ی دبیرستان علامه حلی ۷ (همکاری در فرانت‌اند)
 - 🧰 ابزار: [آرشیو کانال تلگرام](https://github.com/OS-Jalal/tel_extraction)، ذخیره‌ی پیام‌ها و فایل‌ها در یک صفحه‌ی آفلاین با جستجو ([دموی آنلاین](https://os-jalal.github.io/tel_extraction/))
+- 📿 ابزار: [سهراب](https://github.com/OS-Jalal/Sohrab)، خبر دادن پیام‌های مهم گروه‌های شلوغ تلگرام با قانون‌های خودت ([دموی آنلاین](https://os-jalal.github.io/Sohrab/))
 - 🔧 متن‌باز: [PR در شبیه‌ساز رسمی RoboCupJunior](https://github.com/robocup-junior/rcj-soccersim/pull/149) (در انتظار بررسی)
 
 </div>
