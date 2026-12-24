@@ -55,6 +55,7 @@
 ### 🌐 Web
 | Project | What it is | Stack |
 |---|---|---|
+| **[Snow Castle](https://github.com/OS-Jalal/snow-castle)** | Scroll-driven 3D winter story in Persian: a castle, a book you can turn and a real star map · [live demo](https://os-jalal.github.io/snow-castle/) | TypeScript · three.js · Vite |
 | **[HellLib](https://github.com/Wolbyte/HellLib)** | Library management system built by students of Allameh Helli 7; I contributed to the frontend | Next.js · Django · Docker |
 
 ### 🔧 Open-source contributions
@@ -87,6 +88,7 @@
 - 🤖 رباتیک: [Data Force، شبیه‌ساز فوتبال RoboCup](https://github.com/OS-Jalal/Data-Force-helli-7---Iranopen-2026-soccer-simulation) با مستندات فارسی و انگلیسی
 - 🧊 دوقلوی دیجیتال: [فراست](https://github.com/OS-Jalal/frost-iot)، مدل سه‌بعدی یخچال با نمودار زنده، تخمین مصرف برق و هشدار در «بله» ([دموی آنلاین](https://os-jalal.github.io/frost-iot/))
 - 📡 اینترنت اشیا: [FridgeGuard](https://github.com/OS-Jalal/fridgeguard)، پایش دمای یخچال با هشدار در «بله» و داشبورد زنده (دمو بدون سخت‌افزار اجرا می‌شه)
+- 🏰 وب سه‌بعدی: [قصر برفی](https://github.com/OS-Jalal/snow-castle)، یک قصه‌ی زمستانی که با اسکرول جلو می‌ره، با کتاب ورق‌خور و آسمان واقعی ([دموی آنلاین](https://os-jalal.github.io/snow-castle/))
 - 🌐 وب: [HellLib](https://github.com/Wolbyte/HellLib)، سامانه‌ی مدیریت کتابخانه‌ی دبیرستان علامه حلی ۷ (همکاری در فرانت‌اند)
 - 🔧 متن‌باز: [PR در شبیه‌ساز رسمی RoboCupJunior](https://github.com/robocup-junior/rcj-soccersim/pull/149) (در انتظار بررسی)
 
